@@ -1,0 +1,105 @@
+body {
+  margin: 0;
+  background: #1e1e1e;
+  font-family: Arial;
+  color: white;
+}
+
+.container {
+  padding: 20px;
+}
+
+:root {
+  --toastify-font-family: Arial, sans-serif;
+  --toastify-color-dark: #121722;
+  --toastify-color-info: #2f6feb;
+  --toastify-color-success: #238636;
+  --toastify-color-error: #da3633;
+  --toastify-text-color-dark: #f3f7ff;
+  --toastify-toast-min-height: 42px;
+  --toastify-toast-width: 260px;
+  --toastify-toast-padding: 8px 10px;
+}
+
+.app-toast {
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.3);
+}
+
+.app-toast-body {
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0;
+}
+
+.app-toast-progress {
+  height: 4px;
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+.upload-box {
+  margin-bottom: 20px;
+}
+
+.section-title {
+  margin: 12px 0 10px;
+  color: #cbd5e1;
+  font-size: 13px;
+}
+
+input {
+  margin-right: 10px;
+}
+
+.text-input-grid {
+  margin: 10px 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #374151;
+  background: #0f172a;
+  color: #e5e7eb;
+  resize: vertical;
+}
+
+button {
+  padding: 6px 14px;
+  background: #4caf50;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #3b8d3f;
+}
+
+button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+@media (max-width: 768px) {
+  .text-input-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.diff-container {
+  border: 1px solid #333;
+}
+
+.empty {
+  color: gray;
+}
